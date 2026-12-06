@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Espace professeur · Mesonote</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="barre">
+        <a class="marque" href="{{ url_for('professeur') }}"><span class="mini-logo">M</span> Mesonote</a>
+        <div class="utilisateur">👨‍🏫 Professeur <a href="{{ url_for('deconnexion') }}">Déconnexion</a></div>
+    </header>
+    <main class="contenu">
+        <p class="surtitre">ESPACE PROFESSEUR</p>
+        <h1>Bonjour !</h1>
+        <p class="intro">Depuis cet espace, tu pourras publier les cours, devoirs et liens utiles de l'élève.</p>
+        <section class="grille">
+            <article class="carte">
+                <div class="icone">📝</div><h2>Devoirs</h2>
+                <p>Publier des exercices, ajouter une date limite, un lien ou un fichier.</p>
+                <span class="etat">Espace en préparation</span>
+            </article>
+            <article class="carte">
+                <div class="icone">📚</div><h2>Cours</h2>
+                <p>Ajouter les leçons que l'élève pourra consulter.</p>
+                <span class="etat">Espace en préparation</span>
+            </article>
+            <article class="carte">
+                <div class="icone">🔗</div><h2>Liens utiles</h2>
+                <p>Publier les sites et ressources à retrouver facilement.</p>
+                <span class="etat">Espace en préparation</span>
+            </article>
+        </section>
+        <section class="liste-section">
+            <h2>Publications récentes</h2>
+            <p class="vide">Aucune publication pour le moment.</p>
+        </section>
+    </main>
+</body>
+</html>
