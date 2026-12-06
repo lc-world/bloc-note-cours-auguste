@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Espace élève · Mesonote</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="barre">
+        <a class="marque" href="{{ url_for('eleve') }}"><span class="mini-logo">M</span> Mesonote</a>
+        <div class="utilisateur">🎒 Élève <a href="{{ url_for('deconnexion') }}">Déconnexion</a></div>
+    </header>
+    <main class="contenu">
+        <p class="surtitre">ESPACE ÉLÈVE</p>
+        <h1>Bienvenue !</h1>
+        <p class="intro">Retrouve ici les cours et devoirs publiés par ton professeur, ainsi que ton bloc-notes personnel.</p>
+        <section class="grille">
+            <article class="carte">
+                <div class="icone">📚</div><h2>Mes cours</h2>
+                <p>Consulter les leçons publiées par le professeur.</p>
+                <span class="etat">Espace en préparation</span>
+            </article>
+            <article class="carte">
+                <div class="icone">📝</div><h2>Mes devoirs</h2>
+                <p>Retrouver le travail à faire et cocher les devoirs terminés.</p>
+                <span class="etat">Espace en préparation</span>
+            </article>
+            <article class="carte">
+                <div class="icone">📒</div><h2>Mon bloc-notes</h2>
+                <p>Écrire et conserver tes notes personnelles.</p>
+                <span class="etat">Espace en préparation</span>
+            </article>
+            <article class="carte">
+                <div class="icone">🔗</div><h2>Mes liens utiles</h2>
+                <p>Accéder aux ressources partagées par le professeur.</p>
+                <span class="etat">Espace en préparation</span>
+            </article>
+        </section>
+    </main>
+</body>
+</html>
