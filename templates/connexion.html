@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Connexion · Mesonote</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="page-connexion">
+    <main class="connexion">
+        <div class="logo">M</div>
+        <p class="surtitre">TON ESPACE DE COURS</p>
+        <h1>Mesonote</h1>
+        <p class="intro">Retrouve tes cours, tes devoirs et tes notes au même endroit.</p>
+        {% with messages = get_flashed_messages() %}
+          {% if messages %}
+            <div class="erreur">{{ messages[0] }}</div>
+          {% endif %}
+        {% endwith %}
+        <form method="post" class="formulaire">
+            <label for="identifiant">Identifiant</label>
+            <input id="identifiant" name="identifiant" autocomplete="username" required>
+            <label for="mot_de_passe">Mot de passe</label>
+            <input id="mot_de_passe" name="mot_de_passe" type="password" autocomplete="current-password" required>
+            <button type="submit">Se connecter <span>→</span></button>
+        </form>
+        <p class="pied-page">Un espace pour apprendre et s'organiser.</p>
+    </main>
+</body>
+</html>
